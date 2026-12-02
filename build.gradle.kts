@@ -1,5 +1,5 @@
 plugins {
-    id("st.evening.mc.prelude.build") version "1.0.1"
+    id("st.evening.mc.prelude.build") version "1.0.2"
     id("st.evening.kt.invokecontrol") version "2.4.20-0.1.0"
 }
 
